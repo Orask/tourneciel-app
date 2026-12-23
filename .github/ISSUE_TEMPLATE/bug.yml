@@ -1,0 +1,22 @@
+name: Signaler un problème / Report a problem
+description: Quelque chose ne marche pas / Something does not work
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: Que se passe-t-il ? / What happens?
+      description: "Ce message est public : pas de clé de licence ni d'adresse. / This message is public: no licence key or address."
+    validations: { required: true }
+  - type: input
+    id: player
+    attributes: { label: Lecteur de musique / Music player, placeholder: "Spotify, Apple Music, YouTube…" }
+  - type: input
+    id: version
+    attributes: { label: Version de Tourneciel / Tourneciel version }
+  - type: input
+    id: system
+    attributes: { label: Système / System }
+  - type: input
+    id: scene
+    attributes: { label: Ambiance / Ambience }

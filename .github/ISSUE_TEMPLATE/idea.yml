@@ -1,0 +1,17 @@
+name: Proposer une idée / Suggest an idea
+description: Une ambiance, un réglage, une envie / An ambience, a setting, a wish
+labels: [idée]
+body:
+  - type: textarea
+    id: idea
+    attributes: { label: Ton idée / Your idea }
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes: { label: Version de Tourneciel / Tourneciel version }
+  - type: input
+    id: system
+    attributes: { label: Système / System }
+  - type: input
+    id: scene
+    attributes: { label: Ambiance / Ambience }
