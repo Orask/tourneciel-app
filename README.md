@@ -3,7 +3,7 @@
 Un fond d'écran 3D qui suit la musique que tu écoutes. macOS, Windows et Linux.
 A 3D wallpaper that follows the music you listen to. macOS, Windows and Linux.
 
-- **Site et installation / Website and install guide** : https://orask.github.io/tourneciel-app/
+- **Site et installation / Website and install guide** : https://app.tourneciel.workers.dev/
 - **Télécharger / Download** : [dernière version / latest release](https://github.com/Orask/tourneciel-app/releases/latest)
 - **Un problème, une idée ? / A problem, an idea?** : tourneciel.app@gmail.com, ou / or [GitHub](https://github.com/Orask/tourneciel-app/issues/new/choose)
 
